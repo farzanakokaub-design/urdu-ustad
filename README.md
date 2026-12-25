@@ -7,7 +7,7 @@
 An offline-first, colorful, kid-friendly **Flutter Android app** that teaches Urdu from **Class 1 to Class 8 (جماعت اول تا ہشتم)** in authentic **Nastaliq calligraphy**. Built with Google Play Store & Families Policy best practices.
 
 ## 📱 Download APK on Android
-Download the latest signed test build (`arm64-v8a`, ~19 MB) from the **[Releases page](https://github.com/farzanakokaub-design/urdu-ustad/releases/latest)** (`UrduUstad-v1.0.apk`).
+**[⬇️ Download UrduUstad-v1.0.apk (19.1 MB)](https://github.com/farzanakokaub-design/urdu-ustad/raw/main/apk/UrduUstad-v1.0.apk)** *(built for `arm64-v8a`, works on most modern Android phones).*
 
 1. Tap **`UrduUstad-v1.0.apk`** on your Android phone to download.
 2. Open the downloaded file from your **Files** app or **Chrome Downloads**.
