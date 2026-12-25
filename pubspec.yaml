@@ -1,0 +1,42 @@
+name: urdu_ustad
+description: "اردو اُستاد — Interactive Urdu learning app for Classes 1 to 8 in authentic Nastaliq calligraphy."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/app_icon.png
+    - assets/fonts/NotoNastaliqUrdu-OFL.txt
+    - assets/fonts/MehrNastaliqWeb-LICENSE.txt
+
+  fonts:
+    - family: MehrNastaliq
+      fonts:
+        - asset: assets/fonts/MehrNastaliqWeb.ttf
+    - family: NotoNastaliqUrdu
+      fonts:
+        - asset: assets/fonts/NotoNastaliqUrdu-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoNastaliqUrdu-Bold.ttf
+          weight: 700
+    # Optional custom Jameel Noori Nastaleeq slot (verify commercial license before Google Play release):
+    # - family: JameelNooriNastaleeq
+    #   fonts:
+    #     - asset: assets/fonts/JameelNooriNastaleeq.ttf

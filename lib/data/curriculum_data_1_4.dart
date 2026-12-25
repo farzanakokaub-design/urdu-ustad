@@ -1,0 +1,621 @@
+import '../models/curriculum_models.dart';
+import '../theme/app_theme.dart';
+
+final List<GradeLevel> kGrades1To4 = [
+  // ======================= CLASS 1 =======================
+  GradeLevel(
+    number: 1,
+    urduNumber: '۱',
+    title: 'جماعت اول',
+    englishTitle: 'Class 1',
+    ageGroup: 'عمر ۶–۷ سال',
+    themeSummary: 'حروفِ تہجی، مصوّتے اور سادہ الفاظ',
+    teacherWelcome:
+      'آؤ بچو! اردو کی رنگین دنیا میں خوش آمدید۔ آج ہم حروف اور خوبصورت الفاظ کھیل کھیل میں سیکھیں گے۔',
+    emoji: '🌸',
+    primaryColor: AppColors.coral,
+    lightColor: AppColors.coralLight,
+    lessons: [
+      UrduLesson(
+        id: 'c1_l1',
+        title: 'حروفِ تہجی کی سیر',
+        subtitle: 'ا سے ے تک پیارے حروف',
+        emoji: '🔤',
+        xpReward: 20,
+        teacherTip: 'ہر حرف کو اونچی آواز میں پڑھیں اور آس پاس کی کسی چیز کا نام ڈھونڈیں!',
+        sections: [
+          LessonSection(
+            heading: 'پہلے ۱۰ حروف',
+            teacherText: 'اردو دائیں سے بائیں لکھی اور پڑھی جاتی ہے۔ آئیں پہلے حروف دہرائیں:',
+            examples: ['ا — انار', 'ب — بلی', 'پ — پتنگ', 'ت — تتلی', 'ٹ — ٹوپی'],
+            badgeEmoji: '🍎',
+          ),
+          LessonSection(
+            heading: 'شرارتی حروف (جو آگے نہیں جڑتے)',
+            teacherText:
+              'کچھ حروف بہت شرارتی ہوتے ہیں! وہ اپنے بعد آنے والے حرف سے ہاتھ نہیں ملاتے:',
+            examples: ['ا', 'د', 'ڈ', 'ذ', 'ر', 'ڑ', 'ز', 'ژ', 'و'],
+            badgeEmoji: '😄',
+          ),
+          LessonSection(
+            heading: 'چار مصوّتے (آواز دینے والے حروف)',
+            teacherText: 'جس طرح انگریزی میں vowels ہوتے ہیں، اردو میں چار مصوّتے الفاظ بناتے ہیں:',
+            examples: ['ا (با = باپ)', 'و (بو = بوٹ)', 'ی (بی = بیل)', 'ے (بے = بے بی)'],
+            badgeEmoji: '🎵',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c1_l2',
+        title: 'دو حرفی اور سہ حرفی الفاظ',
+        subtitle: 'حروف ملا کر لفظ بنانا',
+        emoji: '🧩',
+        xpReward: 25,
+        teacherTip: 'جب دو حرف آپس میں جڑتے ہیں تو ایک نئی آواز بنتی ہے۔ آہستہ پڑھ کر دیکھیں!',
+        sections: [
+          LessonSection(
+            heading: 'دو حرفی الفاظ',
+            teacherText: 'اب دو حروف کو ملا کر آسان الفاظ بنائیں:',
+            examples: ['آ + م = آم', 'ب + س = بس', 'د + ل = دل', 'پ + ر = پر', 'گ + ل = گل'],
+            badgeEmoji: '🥭',
+          ),
+          LessonSection(
+            heading: 'سہ حرفی الفاظ (تین حروف والے)',
+            teacherText: 'تین حروف سے بہت پیارے الفاظ بنتے ہیں:',
+            examples: ['س + ی + ب = سیب', 'پ + ھ + ل = پھل', 'ق + ل + م = قلم', 'گ + ھ + ر = گھر'],
+            badgeEmoji: '🏠',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c1_l3',
+        title: 'رنگ، پھل اور حمد',
+        subtitle: 'روزمرہ الفاظ اور ننھی نظم',
+        emoji: '🌈',
+        xpReward: 25,
+        teacherTip: 'صبح اٹھ کر ہر اچھی چیز کے لیے اللہ تعالیٰ کا شکر ادا کرنا چاہیے۔',
+        sections: [
+          LessonSection(
+            heading: 'خوبصورت رنگ اور پھل',
+            teacherText: 'رنگوں اور پھلوں کے اردو نام یاد کریں:',
+            examples: ['لال — سیب', 'پیلا — آم', 'سبز — امرود', 'نارنجی — مالٹا', 'نیلا — آسمان'],
+            badgeEmoji: '🎨',
+          ),
+          LessonSection(
+            heading: 'ننھی حمد',
+            teacherText: 'خدا کی تعریف والی نظم کو حمد کہتے ہیں۔ آئیں ساتھ پڑھیں:',
+            examples: [
+              'سب کا مالک ایک خدا ہے',
+              'پھول، پودے، چاند بنایا',
+              'دن کو سورج ہم کو دیا ہے',
+              'شکر کریں ہم ربِ کریم کا',
+            ],
+            badgeEmoji: '🌙',
+          ),
+        ],
+      ),
+    ],
+    quiz: [
+      QuizQuestion(
+        id: 'c1_q1',
+        question: 'لفظ "انار" کس حرف سے شروع ہوتا ہے؟',
+        options: ['ب', 'ا', 'پ', 'ت'],
+        correctIndex: 1,
+        explanation: 'شاباش! ا سے انار ہوتا ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c1_q2',
+        question: 'ان میں سے کون سا حرف "شرارتی حرف" ہے؟',
+        options: ['ب', 'س', 'ر', 'م'],
+        correctIndex: 2,
+        explanation: 'درست! "ر" اپنے بعد آنے والے حرف سے نہیں جڑتا۔',
+      ),
+      QuizQuestion(
+        id: 'c1_q3',
+        question: 'آم کا رنگ عام طور پر کیسا ہوتا ہے؟',
+        options: ['نیلا', 'پیلا', 'سیاہ', 'گلابی'],
+        correctIndex: 1,
+        explanation: 'زبردست! پکا ہوا آم پیلا اور میٹھا ہوتا ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c1_q4',
+        question: 'جس نظم میں اللہ تعالیٰ کی تعریف ہو، اسے کیا کہتے ہیں؟',
+        options: ['کہانی', 'حمد', 'خط', 'مضمون'],
+        correctIndex: 1,
+        explanation: 'بہت خوب! اللہ کی تعریف والی نظم "حمد" کہلاتی ہے۔',
+      ),
+    ],
+    matchGameTitle: 'حرف کو درست لفظ سے ملائیں',
+    matchPairs: [
+      MatchPair(left: 'ا', right: 'انار 🍎'),
+      MatchPair(left: 'ت', right: 'تتلی 🦋'),
+      MatchPair(left: 'پ', right: 'پتنگ 🪁'),
+      MatchPair(left: 'چ', right: 'چاند 🌙'),
+      MatchPair(left: 'م', right: 'مچھلی 🐟'),
+    ],
+    wordBuilders: [
+      WordBuilderItem(
+        id: 'c1_w1',
+        targetWord: 'آم',
+        letterChunks: ['آ', 'م'],
+        hint: 'پھلوں کا بادشاہ',
+        emoji: '🥭',
+      ),
+      WordBuilderItem(
+        id: 'c1_w2',
+        targetWord: 'قلم',
+        letterChunks: ['ق', 'ل', 'م'],
+        hint: 'جس سے ہم لکھتے ہیں',
+        emoji: '✒️',
+      ),
+      WordBuilderItem(
+        id: 'c1_w3',
+        targetWord: 'سیب',
+        letterChunks: ['س', 'ی', 'ب'],
+        hint: 'لال رنگ کا میٹھا پھل',
+        emoji: '🍎',
+      ),
+    ],
+    flashcards: [
+      FlashCardItem(id: 'fc_1_1', gradeNumber: 1, front: 'انار', back: 'Pomegranate — ا سے انار', category: 'پھل', emoji: '🍎'),
+      FlashCardItem(id: 'fc_1_2', gradeNumber: 1, front: 'تتلی', back: 'Butterfly — ت سے تتلی', category: 'حروف', emoji: '🦋'),
+      FlashCardItem(id: 'fc_1_3', gradeNumber: 1, front: 'سبز', back: 'Green — پتوں کا رنگ', category: 'رنگ', emoji: '🌿'),
+      FlashCardItem(id: 'fc_1_4', gradeNumber: 1, front: 'حمد', back: 'اللہ تعالیٰ کی تعریف والی نظم', category: 'ادب', emoji: '🌙'),
+    ],
+  ),
+
+  // ======================= CLASS 2 =======================
+  GradeLevel(
+    number: 2,
+    urduNumber: '۲',
+    title: 'جماعت دوم',
+    englishTitle: 'Class 2',
+    ageGroup: 'عمر ۷–۸ سال',
+    themeSummary: 'جوڑ توڑ، واحد جمع، مذکر مؤنث اور گنتی',
+    teacherWelcome:
+      'پیارے بچو! دوسری جماعت میں ہم الفاظ کو جوڑنا، توڑنا، گنتی اور سچ بولنے کی پیاری کہانی سیکھیں گے۔',
+    emoji: '🦋',
+    primaryColor: AppColors.mango,
+    lightColor: AppColors.mangoLight,
+    lessons: [
+      UrduLesson(
+        id: 'c2_l1',
+        title: 'جوڑ توڑ کا جادو',
+        subtitle: 'الفاظ بنانا اور الگ الگ لکھنا',
+        emoji: '✨',
+        xpReward: 25,
+        teacherTip: 'لفظ بولتے وقت ہر حرف کی آواز پر غور کریں، جوڑ توڑ فوراً آسان ہو جائے گا۔',
+        sections: [
+          LessonSection(
+            heading: 'جوڑ کے لکھیں',
+            teacherText: 'الگ الگ حروف کو ملا کر پورا لفظ بنائیں:',
+            examples: ['ک + ت + ا + ب = کتاب', 'ب + ا + غ = باغ', 'پ + ھ + و + ل = پھول'],
+            badgeEmoji: '📚',
+          ),
+          LessonSection(
+            heading: 'توڑ کے لکھیں',
+            teacherText: 'پورے لفظ کے حروف الگ کریں:',
+            examples: ['تارا = ت + ا + ر + ا', 'پانی = پ + ا + ن + ی', 'مور = م + و + ر'],
+            badgeEmoji: '🦚',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c2_l2',
+        title: 'واحد جمع اور مذکر مؤنث',
+        subtitle: 'ایک سے زیادہ اور نر/مادہ کی پہچان',
+        emoji: '⚖️',
+        xpReward: 25,
+        teacherTip: 'زیادہ تر "ا" پر ختم ہونے والے الفاظ کا جمع "ے" اور مؤنث "ی" سے بنتا ہے۔',
+        sections: [
+          LessonSection(
+            heading: 'واحد اور جمع',
+            teacherText: 'ایک چیز واحد اور ایک سے زیادہ چیزیں جمع کہلاتی ہیں:',
+            examples: ['کتاب ← کتابیں', 'پودا ← پودے', 'تارا ← تارے', 'بچہ ← بچے'],
+            badgeEmoji: '⭐',
+          ),
+          LessonSection(
+            heading: 'مذکر اور مؤنث',
+            teacherText: 'نر کو مذکر اور مادہ کو مؤنث کہتے ہیں:',
+            examples: ['لڑکا ← لڑکی', 'ابو ← امی', 'بھائی ← بہن', 'مرغا ← مرغی'],
+            badgeEmoji: '👨‍👩‍👧‍👦',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c2_l3',
+        title: 'گنتی اور کہانی: سچ کا انعام',
+        subtitle: '۱ تا ۱۰ اردو گنتی اور اخلاقی سبق',
+        emoji: '📖',
+        xpReward: 30,
+        teacherTip: 'سچائی سب سے بڑی دولت ہے؛ سچ بولنے والے پر سب بھروسہ کرتے ہیں۔',
+        sections: [
+          LessonSection(
+            heading: 'اردو گنتی (۱ سے ۱۰)',
+            teacherText: 'لفظوں میں اردو گنتی پڑھیں:',
+            examples: ['۱ ایک', '۲ دو', '۳ تین', '۴ چار', '۵ پانچ', '۶ چھ', '۷ سات', '۸ آٹھ', '۹ نو', '۱۰ دس'],
+            badgeEmoji: '🔢',
+          ),
+          LessonSection(
+            heading: 'سچ کا انعام',
+            teacherText:
+              'ایک دفعہ ننھے احمد سے گلاس ٹوٹ گیا۔ وہ ڈرا نہیں اور سچ سچ امی کو بتا دیا۔ امی نے سچائی پر خوش ہو کر اسے شاباش دی اور گلے لگا لیا۔',
+            examples: ['نتیجہ: ہمیشہ سچ بولنا چاہیے۔'],
+            badgeEmoji: '💖',
+          ),
+        ],
+      ),
+    ],
+    quiz: [
+      QuizQuestion(
+        id: 'c2_q1',
+        question: 'لفظ "کتاب" کی جمع کیا ہوگی؟',
+        options: ['کتابو', 'کتابیں', 'کتبیاں', 'کتابی'],
+        correctIndex: 1,
+        explanation: 'شاباش! کتاب کی درست جمع "کتابیں" ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c2_q2',
+        question: '"لڑکا" کا مؤنث کیا ہے؟',
+        options: ['لڑکے', 'لڑکی', 'لڑکیاں', 'بیٹا'],
+        correctIndex: 1,
+        explanation: 'بہت خوب! لڑکا مذکر اور لڑکی مؤنث ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c2_q3',
+        question: 'سچ بولنے والے بچے کو امی نے کیا دیا؟',
+        options: ['سزا', 'شاباش اور پیار', 'کچھ نہیں', 'ناراضگی'],
+        correctIndex: 1,
+        explanation: 'زبردست! سچائی کا انعام ہمیشہ عزت اور پیار ہوتا ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c2_q4',
+        question: '۷ کو اردو لفظوں میں کیا لکھتے ہیں؟',
+        options: ['پانچ', 'چھ', 'سات', 'آٹھ'],
+        correctIndex: 2,
+        explanation: 'درست! ۷ کو "سات" کہتے ہیں۔',
+      ),
+    ],
+    matchGameTitle: 'واحد کو اس کی جمع سے ملائیں',
+    matchPairs: [
+      MatchPair(left: 'پودا', right: 'پودے'),
+      MatchPair(left: 'کتاب', right: 'کتابیں'),
+      MatchPair(left: 'تارا', right: 'تارے'),
+      MatchPair(left: 'درخت', right: 'درختوں'),
+      MatchPair(left: 'بچہ', right: 'بچے'),
+    ],
+    wordBuilders: [
+      WordBuilderItem(
+        id: 'c2_w1',
+        targetWord: 'کتاب',
+        letterChunks: ['ک', 'ت', 'ا', 'ب'],
+        hint: 'جس سے ہم سبق پڑھتے ہیں',
+        emoji: '📖',
+      ),
+      WordBuilderItem(
+        id: 'c2_w2',
+        targetWord: 'تارا',
+        letterChunks: ['ت', 'ا', 'ر', 'ا'],
+        hint: 'رات کو آسمان پر چمکتا ہے',
+        emoji: '⭐',
+      ),
+      WordBuilderItem(
+        id: 'c2_w3',
+        targetWord: 'پانی',
+        letterChunks: ['پ', 'ا', 'ن', 'ی'],
+        hint: 'پیاس بجھانے والی چیز',
+        emoji: '💧',
+      ),
+    ],
+    flashcards: [
+      FlashCardItem(id: 'fc_2_1', gradeNumber: 2, front: 'پودا ← پودے', back: 'واحد سے جمع', category: 'گرامر', emoji: '🌱'),
+      FlashCardItem(id: 'fc_2_2', gradeNumber: 2, front: 'مرغا ← مرغی', back: 'مذکر سے مؤنث', category: 'گرامر', emoji: '🐓'),
+      FlashCardItem(id: 'fc_2_3', gradeNumber: 2, front: 'آٹھ', back: '۸ — گنتی', category: 'گنتی', emoji: '8️⃣'),
+      FlashCardItem(id: 'fc_2_4', gradeNumber: 2, front: 'سچائی', back: 'Truthfulness — ہمیشہ سچ بولنا', category: 'اخلاق', emoji: '🌟'),
+    ],
+  ),
+
+  // ======================= CLASS 3 =======================
+  GradeLevel(
+    number: 3,
+    urduNumber: '۳',
+    title: 'جماعت سوم',
+    englishTitle: 'Class 3',
+    ageGroup: 'عمر ۸–۹ سال',
+    themeSummary: 'جملہ سازی، متضاد الفاظ، اسم اور موسم',
+    teacherWelcome:
+      'خوش آمدید بچو! تیسری جماعت میں ہم خوبصورت جملے بنانا، الفاظ متضاد اور چاروں موسموں کی سیر کریں گے۔',
+    emoji: '☀️',
+    primaryColor: AppColors.saffron,
+    lightColor: AppColors.saffronLight,
+    lessons: [
+      UrduLesson(
+        id: 'c3_l1',
+        title: 'خوبصورت جملہ سازی اور اسم',
+        subtitle: 'نام والی چیزوں کی پہچان',
+        emoji: '✍️',
+        xpReward: 25,
+        teacherTip: 'ہر اردو جملے کے آخر میں ختمہ (۔) لگانا کبھی نہ بھولیں!',
+        sections: [
+          LessonSection(
+            heading: 'اسم کیا ہوتا ہے؟',
+            teacherText: 'کسی شخص، جگہ یا چیز کے نام کو "اسم" کہتے ہیں:',
+            examples: ['شخص: علی، استاد', 'جگہ: لاہور، اسکول', 'چیز: کرسی، کتاب'],
+            badgeEmoji: '🏷️',
+          ),
+          LessonSection(
+            heading: 'سادہ اور اچھے جملے',
+            teacherText: 'لفظوں کو صحیح ترتیب سے رکھ کر مکمل بات بنائیں:',
+            examples: [
+              'میں روزانہ اسکول جاتا ہوں۔',
+              'پاکستان ہمارا پیارا وطن ہے۔',
+              'باغ میں رنگ برنگے پھول کھلے ہیں۔',
+            ],
+            badgeEmoji: '📝',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c3_l2',
+        title: 'الفاظ متضاد (الٹ معنی)',
+        subtitle: 'دن کا الٹ رات!',
+        emoji: '🔄',
+        xpReward: 25,
+        teacherTip: 'الفاظ متضاد یاد کرنے سے آپ کی اردو بول چال بہت مضبوط ہو جاتی ہے۔',
+        sections: [
+          LessonSection(
+            heading: 'اہم الفاظ متضاد',
+            teacherText: 'جو الفاظ ایک دوسرے کے الٹ معنی دیں، متضاد کہلاتے ہیں:',
+            examples: ['دن ↔ رات', 'خوشی ↔ غم', 'صاف ↔ گندا', 'صبح ↔ شام', 'نیک ↔ بد', 'ٹھنڈا ↔ گرم'],
+            badgeEmoji: '🌗',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c3_l3',
+        title: 'پاکستان کے چار موسم',
+        subtitle: 'سردی، گرمی، بہار اور خزاں',
+        emoji: '🍂',
+        xpReward: 30,
+        teacherTip: 'ہر موسم اللہ کی نعمت ہے اور اپنے ساتھ نئے پھل اور رنگ لاتا ہے۔',
+        sections: [
+          LessonSection(
+            heading: 'چاروں موسموں کی پہچان',
+            teacherText: 'پاکستان میں سال کے دوران چار خوبصورت موسم آتے ہیں:',
+            examples: [
+              'بہار: پھول کھلتے ہیں اور ہریالی چھا جاتی ہے۔',
+              'گرمی: سورج تیز چمکتا ہے، آم کھائے جاتے ہیں۔',
+              'خزاں: درختوں کے پتے زرد ہو کر جھڑتے ہیں۔',
+              'سردی: ٹھنڈی ہوائیں چلتی ہیں اور گرم کپڑے پہنتے ہیں۔',
+            ],
+            badgeEmoji: '🌺',
+          ),
+        ],
+      ),
+    ],
+    quiz: [
+      QuizQuestion(
+        id: 'c3_q1',
+        question: 'کسی شخص، جگہ یا چیز کے نام کو کیا کہتے ہیں؟',
+        options: ['فعل', 'اسم', 'حرف', 'متضاد'],
+        correctIndex: 1,
+        explanation: 'شاباش! نام کو اردو گرامر میں "اسم" کہتے ہیں۔',
+      ),
+      QuizQuestion(
+        id: 'c3_q2',
+        question: '"صاف" کا متضاد لفظ کیا ہے؟',
+        options: ['اجلا', 'گندا', 'میٹھا', 'بڑا'],
+        correctIndex: 1,
+        explanation: 'بہت خوب! صاف کا الٹ یعنی متضاد "گندا" ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c3_q3',
+        question: 'کس موسم میں درختوں کے پتے جھڑ جاتے ہیں؟',
+        options: ['بہار', 'گرمی', 'خزاں', 'سردی'],
+        correctIndex: 2,
+        explanation: 'درست! خزاں میں پتے پیلے ہو کر گر جاتے ہیں۔',
+      ),
+      QuizQuestion(
+        id: 'c3_q4',
+        question: 'اردو جملے کے آخر میں کون سی علامت لگائی جاتی ہے؟',
+        options: ['۔ (ختمہ)', '؟', '!', ','],
+        correctIndex: 0,
+        explanation: 'آفرین! عام جملے کے آخر میں ختمہ (۔) لگایا جاتا ہے۔',
+      ),
+    ],
+    matchGameTitle: 'لفظ کو اس کے متضاد سے ملائیں',
+    matchPairs: [
+      MatchPair(left: 'دن', right: 'رات'),
+      MatchPair(left: 'خوشی', right: 'غم'),
+      MatchPair(left: 'ٹھنڈا', right: 'گرم'),
+      MatchPair(left: 'آسان', right: 'مشکل'),
+      MatchPair(left: 'سچ', right: 'جھوٹ'),
+    ],
+    wordBuilders: [
+      WordBuilderItem(
+        id: 'c3_w1',
+        targetWord: 'بہار',
+        letterChunks: ['ب', 'ہ', 'ا', 'ر'],
+        hint: 'پھولوں کا موسم',
+        emoji: '🌸',
+      ),
+      WordBuilderItem(
+        id: 'c3_w2',
+        targetWord: 'اسکول',
+        letterChunks: ['ا', 'س', 'ک', 'و', 'ل'],
+        hint: 'جہاں ہم تعلیم حاصل کرتے ہیں',
+        emoji: '🏫',
+      ),
+      WordBuilderItem(
+        id: 'c3_w3',
+        targetWord: 'سورج',
+        letterChunks: ['س', 'و', 'ر', 'ج'],
+        hint: 'دن کو روشنی دیتا ہے',
+        emoji: '☀️',
+      ),
+    ],
+    flashcards: [
+      FlashCardItem(id: 'fc_3_1', gradeNumber: 3, front: 'اسم', back: 'شخص، جگہ یا چیز کا نام (Noun)', category: 'گرامر', emoji: '🏷️'),
+      FlashCardItem(id: 'fc_3_2', gradeNumber: 3, front: 'خزاں', back: 'Autumn — پت جھڑ کا موسم', category: 'موسم', emoji: '🍂'),
+      FlashCardItem(id: 'fc_3_3', gradeNumber: 3, front: 'خوشی ↔ غم', back: 'متضاد الفاظ (Opposites)', category: 'متضاد', emoji: '🔄'),
+      FlashCardItem(id: 'fc_3_4', gradeNumber: 3, front: 'ختمہ (۔)', back: 'اردو جملے کے آخر کی علامت', category: 'رموز', emoji: '✍️'),
+    ],
+  ),
+
+  // ======================= CLASS 4 =======================
+  GradeLevel(
+    number: 4,
+    urduNumber: '۴',
+    title: 'جماعت چہارم',
+    englishTitle: 'Class 4',
+    ageGroup: 'عمر ۹–۱۰ سال',
+    themeSummary: 'اسم، فعل، حرف، زمانے، مترادف اور درخواست',
+    teacherWelcome:
+      'شاباش! آپ چوتھی جماعت میں پہنچ گئے۔ اب ہم گرامر کی عمارت مضبوط کریں گے اور درخواست لکھنا سیکھیں گے۔',
+    emoji: '🌿',
+    primaryColor: AppColors.leaf,
+    lightColor: AppColors.leafLight,
+    lessons: [
+      UrduLesson(
+        id: 'c4_l1',
+        title: 'کلمے کی اقسام: اسم، فعل، حرف',
+        subtitle: 'جملے کے تین بنیادی ستون',
+        emoji: '🏛️',
+        xpReward: 30,
+        teacherTip: 'مثال: "عائشہ نے کتاب پڑھی" — عائشہ اور کتاب (اسم)، نے (حرف)، پڑھی (فعل)۔',
+        sections: [
+          LessonSection(
+            heading: 'اسم، فعل اور حرف کا فرق',
+            teacherText: 'ہر بامعنی لفظ کو کلمہ کہتے ہیں، اس کی تین قسمیں ہیں:',
+            examples: [
+              'اسم: کسی چیز، شخص یا جگہ کا نام (احمد، لاہور)',
+              'فعل: کسی کام کا کرنا یا ہونا (لکھنا، دوڑنا، کھانا)',
+              'حرف: اسم اور فعل کو ملانے والا لفظ (نے، کو، سے، میں، پر)',
+            ],
+            badgeEmoji: '🧩',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c4_l2',
+        title: 'زمانے اور مترادف الفاظ',
+        subtitle: 'ماضی، حال، مستقبل اور ہم معنی الفاظ',
+        emoji: '⏳',
+        xpReward: 30,
+        teacherTip: 'ہم معنی الفاظ یعنی مترادف لکھنے سے آپ کی کہانی خوبصورت لگتی ہے۔',
+        sections: [
+          LessonSection(
+            heading: 'تین زمانے',
+            teacherText: 'کام کے وقت کو زمانہ کہتے ہیں:',
+            examples: [
+              'ماضی (گزرا ہوا): سارہ نے کھانا کھایا۔',
+              'حال (موجودہ): سارہ کھانا کھاتی ہے۔',
+              'مستقبل (آنے والا): سارہ کھانا کھائے گی۔',
+            ],
+            badgeEmoji: '🕰️',
+          ),
+          LessonSection(
+            heading: 'مترادف الفاظ (ہم معنی)',
+            teacherText: 'وہ الفاظ جن کے معنی ایک جیسے ہوں:',
+            examples: ['پانی = آب', 'دوست = رفیق', 'سورج = آفتاب', 'چاند = مہتاب', 'پھول = گل'],
+            badgeEmoji: '🤝',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c4_l3',
+        title: 'اتحاد میں برکت اور درخواست نویسی',
+        subtitle: 'اخلاقی کہانی اور اسکول درخواست کا خاکہ',
+        emoji: '📜',
+        xpReward: 30,
+        teacherTip: 'درخواست ہمیشہ ادب اور مختصر الفاظ میں لکھنی چاہیے۔',
+        sections: [
+          LessonSection(
+            heading: 'کہانی: اتحاد میں برکت',
+            teacherText:
+              'ایک کسان نے اپنے بیٹوں کو الگ الگ لکڑی توڑنے کو دی تو فوراً ٹوٹ گئی۔ پھر گٹھا دیا تو کوئی نہ توڑ سکا۔ یوں سب نے سیکھا کہ مل جل کر رہنے میں طاقت ہے۔',
+            examples: ['نتیجہ: اتحاد میں برکت ہے۔'],
+            badgeEmoji: '🪵',
+          ),
+          LessonSection(
+            heading: 'بیماری کی درخواست کا آغاز',
+            teacherText: 'اصول یاد رکھیں:',
+            examples: [
+              'بخدمت جناب ہیڈ ماسٹر / پرنسپل صاحب',
+              'جنابِ عالی! گزارش ہے کہ مجھے بخار ہے...',
+              'العارض: آپ کا تابع فرمان شاگرد',
+            ],
+            badgeEmoji: '✉️',
+          ),
+        ],
+      ),
+    ],
+    quiz: [
+      QuizQuestion(
+        id: 'c4_q1',
+        question: 'جملے "علی کتاب پڑھتا ہے" میں لفظ "پڑھتا ہے" کیا ہے؟',
+        options: ['اسم', 'فعل', 'حرف', 'متضاد'],
+        correctIndex: 1,
+        explanation: 'شاباش! کام کرنے کو "فعل" کہتے ہیں۔',
+      ),
+      QuizQuestion(
+        id: 'c4_q2',
+        question: '"احمد کل لاہور جائے گا" — یہ کون سا زمانہ ہے؟',
+        options: ['ماضی', 'حال', 'مستقبل', 'کوئی نہیں'],
+        correctIndex: 2,
+        explanation: 'زبردست! "جائے گا" آنے والے وقت یعنی مستقبل کو ظاہر کرتا ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c4_q3',
+        question: 'لفظ "آفتاب" کس کا مترادف (ہم معنی) ہے؟',
+        options: ['چاند', 'سورج', 'پانی', 'ستارہ'],
+        correctIndex: 1,
+        explanation: 'درست! سورج کو آفتاب بھی کہتے ہیں۔',
+      ),
+      QuizQuestion(
+        id: 'c4_q4',
+        question: 'کسان کے بیٹوں نے لکڑیوں کے گٹھے سے کیا سیکھا؟',
+        options: ['سستی', 'اتحاد میں برکت', 'لڑائی', 'غصہ'],
+        correctIndex: 1,
+        explanation: 'بہت خوب! مل جل کر کام کرنے میں بڑی طاقت ہوتی ہے۔',
+      ),
+    ],
+    matchGameTitle: 'الفاظ کو ان کے مترادف (ہم معنی) سے ملائیں',
+    matchPairs: [
+      MatchPair(left: 'پانی', right: 'آب'),
+      MatchPair(left: 'سورج', right: 'آفتاب'),
+      MatchPair(left: 'چاند', right: 'مہتاب'),
+      MatchPair(left: 'دوست', right: 'رفیق'),
+      MatchPair(left: 'پھول', right: 'گل'),
+    ],
+    wordBuilders: [
+      WordBuilderItem(
+        id: 'c4_w1',
+        targetWord: 'اتحاد',
+        letterChunks: ['ا', 'ت', 'ح', 'ا', 'د'],
+        hint: 'مل جل کر رہنے کی طاقت',
+        emoji: '🤝',
+      ),
+      WordBuilderItem(
+        id: 'c4_w2',
+        targetWord: 'آفتاب',
+        letterChunks: ['آ', 'ف', 'ت', 'ا', 'ب'],
+        hint: 'سورج کا ہم معنی لفظ',
+        emoji: '🌞',
+      ),
+      WordBuilderItem(
+        id: 'c4_w3',
+        targetWord: 'درخواست',
+        letterChunks: ['د', 'ر', 'خ', 'و', 'ا', 'س', 'ت'],
+        hint: 'پرنسپل صاحب کو چھٹی کے لیے لکھا جاتا ہے',
+        emoji: '📄',
+      ),
+    ],
+    flashcards: [
+      FlashCardItem(id: 'fc_4_1', gradeNumber: 4, front: 'فعل', back: 'کام کا کرنا یا ہونا (Verb)', category: 'گرامر', emoji: '🏃'),
+      FlashCardItem(id: 'fc_4_2', gradeNumber: 4, front: 'زمانہ ماضی', back: 'گزرا ہوا وقت (Past Tense)', category: 'زمانے', emoji: '⏪'),
+      FlashCardItem(id: 'fc_4_3', gradeNumber: 4, front: 'آفتاب / مہتاب', back: 'سورج / چاند کے مترادف', category: 'مترادف', emoji: '🌙'),
+      FlashCardItem(id: 'fc_4_4', gradeNumber: 4, front: 'العارض', back: 'درخواست کے آخر میں لکھا جانے والا لفظ', category: 'تحریر', emoji: '✉️'),
+    ],
+  ),
+];

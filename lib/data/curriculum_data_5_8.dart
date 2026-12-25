@@ -1,0 +1,585 @@
+import '../models/curriculum_models.dart';
+import '../theme/app_theme.dart';
+
+final List<GradeLevel> kGrades5To8 = [
+  // ======================= CLASS 5 =======================
+  GradeLevel(
+    number: 5,
+    urduNumber: '۵',
+    title: 'جماعت پنجم',
+    englishTitle: 'Class 5',
+    ageGroup: 'عمر ۱۰–۱۱ سال',
+    themeSummary: 'محاورات، اسم معرفہ و نکرہ، خطوط اور اقبالؔ کی دعا',
+    teacherWelcome:
+      'پیارے طالب علمو! پانچویں جماعت میں ہم علامہ اقبالؔ کی دعا، خوبصورت محاورات اور خط لکھنے کا سلیقہ سیکھیں گے۔',
+    emoji: '🕊️',
+    primaryColor: AppColors.sky,
+    lightColor: AppColors.skyLight,
+    lessons: [
+      UrduLesson(
+        id: 'c5_l1',
+        title: 'اسمِ معرفہ اور اسمِ نکرہ',
+        subtitle: 'خاص نام اور عام نام کا فرق',
+        emoji: '🔎',
+        xpReward: 30,
+        teacherTip: 'مثال: "شہر" عام ہے (نکرہ)، لیکن "کراچی" خاص ہے (معرفہ)!',
+        sections: [
+          LessonSection(
+            heading: 'پہچان کا آسان اصول',
+            teacherText: 'معرفہ مطلب خاص، اور نکرہ مطلب عام:',
+            examples: [
+              'اسمِ نکرہ (عام نام): لڑکا، کتاب، دریا، شہر',
+              'اسمِ معرفہ (خاص نام): قائدِ اعظم، قرآنِ مجید، دریائے سندھ، اسلام آباد',
+            ],
+            badgeEmoji: '🇵🇰',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c5_l2',
+        title: 'دلچسپ محاورات',
+        subtitle: 'گفتگو کو خوبصورت بنانے والے جملے',
+        emoji: '💎',
+        xpReward: 30,
+        teacherTip: 'محاورہ لفظی معنی کے بجائے خاص مجازی معنی دیتا ہے۔',
+        sections: [
+          LessonSection(
+            heading: 'روزمرہ کے مشہور محاورات',
+            teacherText: 'ان کے معنی اور استعمال ذہن نشین کریں:',
+            examples: [
+              'آنکھ کا تارا ہونا — بہت پیارا ہونا',
+              'باغ باغ ہونا — بہت خوش ہونا',
+              'ناک میں دم کرنا — بہت تنگ کرنا',
+              'جان میں جان آنا — سکون ملنا',
+            ],
+            badgeEmoji: '🌟',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c5_l3',
+        title: 'نظم: لب پہ آتی ہے دعا (علامہ اقبالؔ)',
+        subtitle: 'بچوں کی دعا اور خط نویسی',
+        emoji: '🤲',
+        xpReward: 35,
+        teacherTip: 'خط کے آخر میں لکھنے والے کا نام، تاریخ اور سلام لکھنا نہ بھولیں۔',
+        sections: [
+          LessonSection(
+            heading: 'بچوں کی دعا کے مشہور اشعار',
+            teacherText: 'ہمارے قومی شاعر علامہ محمد اقبالؔ فرماتے ہیں:',
+            examples: [
+              'لب پہ آتی ہے دعا بن کے تمنا میری',
+              'زندگی شمع کی صورت ہو خدایا میری',
+              'ہو مرا کام غریبوں کی حمایت کرنا',
+              'دردمندوں سے ضعیفوں سے محبت کرنا',
+            ],
+            badgeEmoji: '🕯️',
+          ),
+        ],
+      ),
+    ],
+    quiz: [
+      QuizQuestion(
+        id: 'c5_q1',
+        question: 'ان میں سے کون سا لفظ "اسمِ معرفہ" (خاص نام) ہے؟',
+        options: ['شہر', 'کتاب', 'علامہ اقبالؔ', 'پہاڑ'],
+        correctIndex: 2,
+        explanation: 'شاباش! علامہ اقبالؔ ایک خاص شخصیت کا نام ہے، اس لیے یہ اسمِ معرفہ ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c5_q2',
+        question: 'محاورہ "باغ باغ ہونا" کا کیا مطلب ہے؟',
+        options: ['باغ میں جانا', 'بہت خوش ہونا', 'ناراض ہونا', 'تھک جانا'],
+        correctIndex: 1,
+        explanation: 'زبردست! باغ باغ ہونا یعنی دل کا بے حد خوش ہونا۔',
+      ),
+      QuizQuestion(
+        id: 'c5_q3',
+        question: 'نظم "لب پہ آتی ہے دعا" کس شاعر نے لکھی ہے؟',
+        options: ['الطاف حسین حالی', 'علامہ محمد اقبالؔ', 'مرزا غالب', 'میر تقی میر'],
+        correctIndex: 1,
+        explanation: 'آفرین! یہ مشہور دعا ہمارے قومی شاعر علامہ اقبالؔ کی ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c5_q4',
+        question: 'اگر کوئی بچہ اپنے والدین کو بہت پیارا ہو، تو کون سا محاورہ لگے گا؟',
+        options: ['آنکھ کا تارا ہونا', 'ناک میں دم کرنا', 'ہاتھ پاؤں پھولنا', 'پانی پانی ہونا'],
+        correctIndex: 0,
+        explanation: 'بہت خوب! آنکھ کا تارا ہونا مطلب نہایت پیارا ہونا۔',
+      ),
+    ],
+    matchGameTitle: 'محاورے کو اس کے درست مطلب سے ملائیں',
+    matchPairs: [
+      MatchPair(left: 'آنکھ کا تارا', right: 'بہت پیارا ہونا'),
+      MatchPair(left: 'باغ باغ ہونا', right: 'بہت خوش ہونا'),
+      MatchPair(left: 'جان میں جان آنا', right: 'سکون ملنا'),
+      MatchPair(left: 'پانی پانی ہونا', right: 'شرمندہ ہونا'),
+      MatchPair(left: 'ناک میں دم کرنا', right: 'بہت تنگ کرنا'),
+    ],
+    wordBuilders: [
+      WordBuilderItem(
+        id: 'c5_w1',
+        targetWord: 'محاورہ',
+        letterChunks: ['م', 'ح', 'ا', 'و', 'ر', 'ہ'],
+        hint: 'خاص معنی دینے والا جملہ',
+        emoji: '💬',
+      ),
+      WordBuilderItem(
+        id: 'c5_w2',
+        targetWord: 'تمنا',
+        letterChunks: ['ت', 'م', 'ن', 'ا'],
+        hint: 'لب پہ آتی ہے دعا بن کے ___ میری',
+        emoji: '🤲',
+      ),
+      WordBuilderItem(
+        id: 'c5_w3',
+        targetWord: 'معرفہ',
+        letterChunks: ['م', 'ع', 'ر', 'ف', 'ہ'],
+        hint: 'خاص نام کو اسمِ ___ کہتے ہیں',
+        emoji: '🏅',
+      ),
+    ],
+    flashcards: [
+      FlashCardItem(id: 'fc_5_1', gradeNumber: 5, front: 'اسمِ معرفہ', back: 'خاص نام (Proper Noun) — جیسے لاہور', category: 'گرامر', emoji: '📍'),
+      FlashCardItem(id: 'fc_5_2', gradeNumber: 5, front: 'اسمِ نکرہ', back: 'عام نام (Common Noun) — جیسے شہر', category: 'گرامر', emoji: '🏙️'),
+      FlashCardItem(id: 'fc_5_3', gradeNumber: 5, front: 'پانی پانی ہونا', back: 'بہت زیادہ شرمندہ ہونا', category: 'محاورہ', emoji: '😳'),
+      FlashCardItem(id: 'fc_5_4', gradeNumber: 5, front: 'بچوں کی دعا', back: 'شاعر: علامہ محمد اقبالؔ', category: 'شاعری', emoji: '🕯️'),
+    ],
+  ),
+
+  // ======================= CLASS 6 =======================
+  GradeLevel(
+    number: 6,
+    urduNumber: '۶',
+    title: 'جماعت ششم',
+    englishTitle: 'Class 6',
+    ageGroup: 'عمر ۱۱–۱۲ سال',
+    themeSummary: 'صفت و موصوف، سابقے لاحقے، مضمون نویسی اور محنت',
+    teacherWelcome:
+      'خوش آمدید! چھٹی جماعت میں ہم اپنی تحریر کو نکھارنے کے لیے صفت، سابقے لاحقے اور مضمون کا خاکہ سیکھیں گے۔',
+    emoji: '🚀',
+    primaryColor: AppColors.emerald,
+    lightColor: AppColors.emeraldLight,
+    lessons: [
+      UrduLesson(
+        id: 'c6_l1',
+        title: 'صفت اور موصوف',
+        subtitle: 'کسی چیز کی اچھائی، برائی یا تعداد',
+        emoji: '🌟',
+        xpReward: 30,
+        teacherTip: 'جملہ: "نیلا آسمان" — اس میں "نیلا" صفت اور "آسمان" موصوف ہے۔',
+        sections: [
+          LessonSection(
+            heading: 'صفت کی پہچان',
+            teacherText: 'جو لفظ کسی اسم کی خوبی، خامی، رنگ یا مقدار بتائے، وہ "صفت" کہلاتا ہے اور جس کی صفت بیان ہو وہ "موصوف":',
+            examples: ['ہوشیار طالب علم (ہوشیار = صفت)', 'میٹھے آم (میٹھے = صفت)', 'لمبا درخت (لمبا = صفت)'],
+            badgeEmoji: '🎯',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c6_l2',
+        title: 'سابقے اور لاحقے',
+        subtitle: 'نئے الفاظ بنانے کا دلچسپ طریقہ',
+        emoji: '🔗',
+        xpReward: 30,
+        teacherTip: 'سابقہ لفظ کے شروع میں لگتا ہے اور لاحقہ لفظ کے آخر میں!',
+        sections: [
+          LessonSection(
+            heading: 'سابقے (Prefixes)',
+            teacherText: 'جو کسی لفظ کے شروع میں لگ کر نیا لفظ بنائیں:',
+            examples: ['ان + پڑھ = ان پڑھ', 'بے + ادب = بے ادب', 'خوش + بو = خوشبو', 'نا + سمجھ = ناسمجھ'],
+            badgeEmoji: '➡️',
+          ),
+          LessonSection(
+            heading: 'لاحقے (Suffixes)',
+            teacherText: 'جو کسی لفظ کے آخر میں لگ کر نیا لفظ بنائیں:',
+            examples: ['دکان + دار = دکاندار', 'وطن + پرست = وطن پرست', 'گل + ستان = گلستان', 'عقل + مند = عقلمند'],
+            badgeEmoji: '⬅️',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c6_l3',
+        title: 'مضمون نویسی کا خاکہ: محنت کی عظمت',
+        subtitle: 'تعارف، نفسِ مضمون اور اختتام',
+        emoji: '📝',
+        xpReward: 35,
+        teacherTip: 'مضمون ہمیشہ تین حصوں میں لکھیں: تمہید (آغاز)، درمیانی بحث اور خوبصورت اختتام۔',
+        sections: [
+          LessonSection(
+            heading: 'اچھا مضمون کیسے لکھیں؟',
+            teacherText: 'مضمون "محنت کی عظمت" کے لیے یہ خاکہ استعمال کریں:',
+            examples: [
+              '۱۔ تمہید: محنت کامیابی کی کنجی ہے۔',
+              '۲۔ دلائل: کسان، مزدور اور طالب علم سب محنت سے آگے بڑھتے ہیں۔',
+              '۳۔ اختتام: سستی ناکامی لاتی ہے جبکہ محنت عزت دلاتی ہے۔',
+            ],
+            badgeEmoji: '🏆',
+          ),
+        ],
+      ),
+    ],
+    quiz: [
+      QuizQuestion(
+        id: 'c6_q1',
+        question: '"خوبصورت باغ" میں لفظ "خوبصورت" کیا ہے؟',
+        options: ['موصوف', 'صفت', 'فعل', 'حرف'],
+        correctIndex: 1,
+        explanation: 'شاباش! خوبصورت باغ کی خوبی ہے، اس لیے یہ صفت ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c6_q2',
+        question: 'لفظ "بے ادب" میں "بے" کیا ہے؟',
+        options: ['لاحقہ', 'سابقہ', 'محاورہ', 'ضمیر'],
+        correctIndex: 1,
+        explanation: 'درست! شروع میں جڑنے والا ٹکڑا "سابقہ" کہلاتا ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c6_q3',
+        question: 'لاحقہ "دار" لگا کر درست لفظ کون سا بنتا ہے؟',
+        options: ['دارخوش', 'دکاندار', 'بےدار', 'نا دار'],
+        correctIndex: 1,
+        explanation: 'زبردست! دکان + دار = دکاندار (لاحقہ آخر میں آتا ہے)۔',
+      ),
+      QuizQuestion(
+        id: 'c6_q4',
+        question: 'مضمون کے پہلے حصے کو کیا کہتے ہیں؟',
+        options: ['اختتام', 'تمہید (تعارف)', 'خلاصہ', 'حوالہ'],
+        correctIndex: 1,
+        explanation: 'بہت خوب! مضمون کا آغاز "تمہید" یا تعارف کہلاتا ہے۔',
+      ),
+    ],
+    matchGameTitle: 'سابقے یا لاحقے سے مکمل لفظ ملائیں',
+    matchPairs: [
+      MatchPair(left: 'خوش +', right: 'بو'),
+      MatchPair(left: 'بے +', right: 'وفا'),
+      MatchPair(left: 'دکان +', right: 'دار'),
+      MatchPair(left: 'گل +', right: 'ستان'),
+      MatchPair(left: 'ان +', right: 'پڑھ'),
+    ],
+    wordBuilders: [
+      WordBuilderItem(
+        id: 'c6_w1',
+        targetWord: 'خوشبو',
+        letterChunks: ['خ', 'و', 'ش', 'ب', 'و'],
+        hint: 'سابقہ "خوش" سے بننے والا پیارا لفظ',
+        emoji: '🌹',
+      ),
+      WordBuilderItem(
+        id: 'c6_w2',
+        targetWord: 'دکاندار',
+        letterChunks: ['د', 'ک', 'ا', 'ن', 'د', 'ا', 'ر'],
+        hint: 'لاحقہ "دار" والا لفظ',
+        emoji: '🏪',
+      ),
+      WordBuilderItem(
+        id: 'c6_w3',
+        targetWord: 'محنت',
+        letterChunks: ['م', 'ح', 'ن', 'ت'],
+        hint: 'کامیابی کی کنجی',
+        emoji: '💪',
+      ),
+    ],
+    flashcards: [
+      FlashCardItem(id: 'fc_6_1', gradeNumber: 6, front: 'صفت و موصوف', back: 'خوبی (Adjective) اور جس کی خوبی بیان ہو (Noun)', category: 'گرامر', emoji: '🎯'),
+      FlashCardItem(id: 'fc_6_2', gradeNumber: 6, front: 'سابقہ', back: 'لفظ کے شروع میں لگنے والا حصہ (Prefix)', category: 'گرامر', emoji: '➡️'),
+      FlashCardItem(id: 'fc_6_3', gradeNumber: 6, front: 'لاحقہ', back: 'لفظ کے آخر میں لگنے والا حصہ (Suffix)', category: 'گرامر', emoji: '⬅️'),
+      FlashCardItem(id: 'fc_6_4', gradeNumber: 6, front: 'تمہید', back: 'مضمون کا خوبصورت تعارفی آغاز', category: 'تحریر', emoji: '📝'),
+    ],
+  ),
+
+  // ======================= CLASS 7 =======================
+  GradeLevel(
+    number: 7,
+    urduNumber: '۷',
+    title: 'جماعت ہفتم',
+    englishTitle: 'Class 7',
+    ageGroup: 'عمر ۱۲–۱۳ سال',
+    themeSummary: 'فاعل مفعول فعل، مرکب الفاظ، تشبیہ اور مکالمہ نویسی',
+    teacherWelcome:
+      'آفرین! ساتویں جماعت میں اب آپ ادب کی خوبصورتی — تشبیہ، مرکبات اور مکالمہ نگاری — سے واقف ہوں گے۔',
+    emoji: '🎨',
+    primaryColor: AppColors.plum,
+    lightColor: AppColors.plumLight,
+    lessons: [
+      UrduLesson(
+        id: 'c7_l1',
+        title: 'فاعل، مفعول اور فعل',
+        subtitle: 'جملے کا مکمل سائنسی ڈھانچہ',
+        emoji: '⚙️',
+        xpReward: 35,
+        teacherTip: 'سادہ ترتیب یاد رکھیں: فاعل (کام کرنے والا) + مفعول (جس پر کام ہو) + فعل (کام)۔',
+        sections: [
+          LessonSection(
+            heading: 'جملے کا تجزیہ',
+            teacherText: 'مثال: "احمد نے آم کھایا۔"',
+            examples: ['فاعل: احمد (کام کرنے والا)', 'مفعول: آم (جس چیز کو کھایا)', 'فعل: کھایا (کام)'],
+            badgeEmoji: '🔍',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c7_l2',
+        title: 'مرکبِ اضافی اور تشبیہ',
+        subtitle: 'لفظوں کی خوبصورت جوڑی اور شاعرانہ انداز',
+        emoji: '✨',
+        xpReward: 35,
+        teacherTip: 'تشبیہ میں "کی طرح"، "جیسا"، "مانند" جیسے الفاظ استعمال ہوتے ہیں۔',
+        sections: [
+          LessonSection(
+            heading: 'مرکبِ اضافی اور توصیفی',
+            teacherText: 'دو اسموں کا تعلق ظاہر کرنے والے مرکبات:',
+            examples: [
+              'مرکبِ اضافی (کا، کی، کے): علی کی کتاب، علم کا نور',
+              'مرکبِ توصیفی (خوبی والا): بہادر سپاہی، ٹھنڈا پانی',
+            ],
+            badgeEmoji: '🔗',
+          ),
+          LessonSection(
+            heading: 'تشبیہ کا تعارف',
+            teacherText: 'ایک چیز کو خوبی میں دوسری چیز جیسا کہنا "تشبیہ" ہے:',
+            examples: ['بچہ چاند کی طرح خوبصورت ہے۔', 'سپاہی شیر کی مانند بہادر ہے۔'],
+            badgeEmoji: '🦁',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c7_l3',
+        title: 'مکالمہ نویسی اور ماحول کی صفائی',
+        subtitle: 'دو دوستوں کی دلچسپ گفتگو',
+        emoji: '💬',
+        xpReward: 35,
+        teacherTip: 'مکالمہ ہمیشہ فطری، شائستہ اور بامقصد انداز میں لکھا جائے۔',
+        sections: [
+          LessonSection(
+            heading: 'مکالمے کا نمونہ',
+            teacherText: 'موضوع: ماحول کی صفائی اور شجرکاری',
+            examples: [
+              'حمزہ: السلام علیکم زین! تم ہاتھ میں پودا کیوں لائے ہو؟',
+              'زین: وعلیکم السلام! ہم سب کو مل کر اپنے محلے کو سرسبز بنانا چاہیے۔',
+            ],
+            badgeEmoji: '🌳',
+          ),
+        ],
+      ),
+    ],
+    quiz: [
+      QuizQuestion(
+        id: 'c7_q1',
+        question: 'جملہ "سارہ نے خط لکھا" میں مفعول کون سا لفظ ہے؟',
+        options: ['سارہ', 'خط', 'لکھا', 'نے'],
+        correctIndex: 1,
+        explanation: 'شاباش! جس چیز پر کام ہو وہ "مفعول" ہے۔ یہاں "خط" مفعول ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c7_q2',
+        question: '"بچہ چاند کی طرح خوبصورت ہے" — یہ کس ادب کے اصول کی مثال ہے؟',
+        options: ['سابقہ', 'تشبیہ', 'ضرب المثل', 'ختمہ'],
+        correctIndex: 1,
+        explanation: 'زبردست! "کی طرح" کی وجہ سے یہ تشبیہ ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c7_q3',
+        question: '"علم کا نور" گرامر میں کون سا مرکب ہے؟',
+        options: ['مرکبِ اضافی', 'مرکبِ توصیفی', 'فعل حال', 'واحد جمع'],
+        correctIndex: 0,
+        explanation: 'بہت خوب! "کا، کی، کے" کا تعلق مرکبِ اضافی کہلاتا ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c7_q4',
+        question: 'دو افراد کی آپسی گفتگو کو تحریری شکل میں کیا کہتے ہیں؟',
+        options: ['خلاصہ', 'مکالمہ', 'درخواست', 'حمد'],
+        correctIndex: 1,
+        explanation: 'آفرین! دو کرداروں کی بات چیت "مکالمہ" کہلاتی ہے۔',
+      ),
+    ],
+    matchGameTitle: 'ادبی اصطلاح کو اس کی مثال سے ملائیں',
+    matchPairs: [
+      MatchPair(left: 'فاعل', right: 'کام کرنے والا'),
+      MatchPair(left: 'مفعول', right: 'جس پر کام ہو'),
+      MatchPair(left: 'مرکبِ اضافی', right: 'علم کا نور'),
+      MatchPair(left: 'تشبیہ', right: 'شیر کی مانند بہادر'),
+      MatchPair(left: 'مکالمہ', right: 'دو دوستوں کی گفتگو'),
+    ],
+    wordBuilders: [
+      WordBuilderItem(
+        id: 'c7_w1',
+        targetWord: 'تشبیہ',
+        letterChunks: ['ت', 'ش', 'ب', 'ی', 'ہ'],
+        hint: 'ایک چیز کو دوسری جیسا کہنا',
+        emoji: '🦁',
+      ),
+      WordBuilderItem(
+        id: 'c7_w2',
+        targetWord: 'مکالمہ',
+        letterChunks: ['م', 'ک', 'ا', 'ل', 'م', 'ہ'],
+        hint: 'دو افراد کی تحریری گفتگو',
+        emoji: '💬',
+      ),
+      WordBuilderItem(
+        id: 'c7_w3',
+        targetWord: 'شجرکاری',
+        letterChunks: ['ش', 'ج', 'ر', 'ک', 'ا', 'ر', 'ی'],
+        hint: 'درخت اور پودے لگانا',
+        emoji: '🌳',
+      ),
+    ],
+    flashcards: [
+      FlashCardItem(id: 'fc_7_1', gradeNumber: 7, front: 'فاعل / مفعول', back: 'Subject (کام کرنے والا) / Object (جس پر کام ہو)', category: 'گرامر', emoji: '⚙️'),
+      FlashCardItem(id: 'fc_7_2', gradeNumber: 7, front: 'مرکبِ اضافی', back: 'کا، کی، کے کے تعلق والے الفاظ', category: 'گرامر', emoji: '🔗'),
+      FlashCardItem(id: 'fc_7_3', gradeNumber: 7, front: 'تشبیہ', back: 'مشترک خوبی کی وجہ سے کسی چیز کو دوسری جیسا کہنا', category: 'بلاغت', emoji: '✨'),
+      FlashCardItem(id: 'fc_7_4', gradeNumber: 7, front: 'شجرکاری', back: 'ماحول بچانے کے لیے نئے درخت لگانا', category: 'ماحول', emoji: '🌲'),
+    ],
+  ),
+
+  // ======================= CLASS 8 =======================
+  GradeLevel(
+    number: 8,
+    urduNumber: '۸',
+    title: 'جماعت ہشتم',
+    englishTitle: 'Class 8',
+    ageGroup: 'عمر ۱۳–۱۴ سال',
+    themeSummary: 'اصنافِ ادب، ردیف و قافیہ، استعارہ اور خلاصہ نویسی',
+    teacherWelcome:
+      'ماشاءاللہ! آٹھویں جماعت میں پہنچنے پر مبارک باد! اب ہم اردو ادب، شاعری کے اصول اور بورڈ سطح کی تحریر پر عبور حاصل کریں گے۔',
+    emoji: '👑',
+    primaryColor: AppColors.indigo,
+    lightColor: AppColors.indigoLight,
+    lessons: [
+      UrduLesson(
+        id: 'c8_l1',
+        title: 'اصنافِ ادب کا گلدستہ',
+        subtitle: 'حمد، نعت، نظم، غزل اور افسانہ',
+        emoji: '📚',
+        xpReward: 40,
+        teacherTip: 'حمد اور نعت میں فرق ہمیشہ امتحان میں پوچھا جاتا ہے — اچھی طرح یاد رکھیں!',
+        sections: [
+          LessonSection(
+            heading: 'نظم اور نثر کی اہم اقسام',
+            teacherText: 'ہر صنف کی اپنی منفرد پہچان ہوتی ہے:',
+            examples: [
+              'حمد: اللہ تعالیٰ کی تعریف والی نظم',
+              'نعت: حضرت محمد ﷺ کی تعریف والی نظم',
+              'غزل: جس کا ہر شعر الگ مکمل خیال دے',
+              'افسانہ: ایسی مختصر کہانی جو ایک ہی نشست میں پڑھی جائے',
+            ],
+            badgeEmoji: '🌹',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c8_l2',
+        title: 'ردیف، قافیہ اور استعارہ',
+        subtitle: 'شاعری کے موتی اور خوبصورتی',
+        emoji: '🎭',
+        xpReward: 40,
+        teacherTip: 'تشبیہ میں "کی طرح" آتا ہے، مگر استعارہ میں کسی چیز کو براہِ راست وہی کہہ دیا جاتا ہے!',
+        sections: [
+          LessonSection(
+            heading: 'ردیف اور قافیہ کی پہچان',
+            teacherText: 'مصرعے کے آخر میں:',
+            examples: [
+              'قافیہ: ہم آواز الفاظ جو بار بار بدلیں (دِل، مِل، سِل)',
+              'ردیف: وہ لفظ یا الفاظ جو ہر شعر کے آخر میں بالکل ایک جیسے آئیں (تھا، ہے، گیا)',
+            ],
+            badgeEmoji: '🎶',
+          ),
+          LessonSection(
+            heading: 'استعارہ (Metaphor)',
+            teacherText: 'کسی چیز کو اس کی خوبی کے سبب براہِ راست وہی نام دینا:',
+            examples: ['ماں نے کہا: میرا شیر آیا! (بیٹے کو براہِ راست شیر کہا)', 'وہ چاند مسکرا رہا ہے۔'],
+            badgeEmoji: '🌙',
+          ),
+        ],
+      ),
+      UrduLesson(
+        id: 'c8_l3',
+        title: 'ضرب الامثال اور خلاصہ نویسی',
+        subtitle: 'گہری حکمت اور ایک تہائی میں تحریر سمیٹنا',
+        emoji: '🏆',
+        xpReward: 40,
+        teacherTip: 'خلاصہ اصل عبارت کے تقریباً ایک تہائی (1/3) حصے میں اور اپنے الفاظ میں ہونا چاہیے۔',
+        sections: [
+          LessonSection(
+            heading: 'مشہور ضرب الامثال',
+            teacherText: 'تجربے سے نکلی ہوئی حکمت کی باتیں:',
+            examples: [
+              'جیسی کرنی ویسی بھرنی — جیسا عمل ویسا بدلہ',
+              'ناچ نہ جانے آنگن ٹیڑھا — اپنی خامی دوسروں پر ڈالنا',
+              'تالی ایک ہاتھ سے نہیں بجتی — جھگڑے میں دونوں کا قصور ہوتا ہے',
+            ],
+            badgeEmoji: '💡',
+          ),
+        ],
+      ),
+    ],
+    quiz: [
+      QuizQuestion(
+        id: 'c8_q1',
+        question: 'جس نظم میں حضور اکرم ﷺ کی تعریف بیان ہو، اسے کیا کہتے ہیں؟',
+        options: ['حمد', 'نعت', 'مناجات', 'مرثیہ'],
+        correctIndex: 1,
+        explanation: 'ماشاءاللہ! نبی کریم ﷺ کی مدح والی نظم "نعت" کہلاتی ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c8_q2',
+        question: 'شعر کے آخر میں آنے والے ہم آواز الفاظ کیا کہلاتے ہیں؟',
+        options: ['ردیف', 'قافیہ', 'استعارہ', 'مطلع'],
+        correctIndex: 1,
+        explanation: 'شاباش! ہم آواز الفاظ جیسے دل، مل، گل "قافیہ" کہلاتے ہیں۔',
+      ),
+      QuizQuestion(
+        id: 'c8_q3',
+        question: '"میرا شیر امتحان میں اول آیا" — اس میں لفظ "شیر" کیا ہے؟',
+        options: ['تشبیہ', 'استعارہ', 'حرف', 'مفعول'],
+        correctIndex: 1,
+        explanation: 'زبردست! یہاں "کی طرح" استعمال کیے بغیر بیٹے کو براہِ راست شیر کہا گیا، یہ استعارہ ہے۔',
+      ),
+      QuizQuestion(
+        id: 'c8_q4',
+        question: 'کسی سبق کا خلاصہ اصل عبارت کے کتنے حصے کے برابر ہونا چاہیے؟',
+        options: ['دُگنا', 'تقریباً ایک تہائی (۱/۳)', 'پورا کا پورا', 'ایک لفظ'],
+        correctIndex: 1,
+        explanation: 'کمال کر دیا! اچھا خلاصہ اصل متن کا تقریباً ایک تہائی ہوتا ہے۔',
+      ),
+    ],
+    matchGameTitle: 'صنف یا اصطلاح کو اس کی تعریف سے ملائیں',
+    matchPairs: [
+      MatchPair(left: 'نعت', right: 'حضور ﷺ کی تعریف'),
+      MatchPair(left: 'قافیہ', right: 'ہم آواز الفاظ'),
+      MatchPair(left: 'ردیف', right: 'ایک جیسے دہرائے الفاظ'),
+      MatchPair(left: 'افسانہ', right: 'مختصر ادبی کہانی'),
+      MatchPair(left: 'استعارہ', right: 'براہِ راست تشبیہ'),
+    ],
+    wordBuilders: [
+      WordBuilderItem(
+        id: 'c8_w1',
+        targetWord: 'استعارہ',
+        letterChunks: ['ا', 'س', 'ت', 'ع', 'ا', 'ر', 'ہ'],
+        hint: 'میرا شیر آیا — یہ کون سی بلاغت ہے؟',
+        emoji: '🎭',
+      ),
+      WordBuilderItem(
+        id: 'c8_w2',
+        targetWord: 'قافیہ',
+        letterChunks: ['ق', 'ا', 'ف', 'ی', 'ہ'],
+        hint: 'شعر کے ہم آواز الفاظ',
+        emoji: '🎶',
+      ),
+      WordBuilderItem(
+        id: 'c8_w3',
+        targetWord: 'خلاصہ',
+        letterChunks: ['خ', 'ل', 'ا', 'ص', 'ہ'],
+        hint: 'ایک تہائی میں نچوڑ لکھنا',
+        emoji: '📋',
+      ),
+    ],
+    flashcards: [
+      FlashCardItem(id: 'fc_8_1', gradeNumber: 8, front: 'قافیہ', back: 'ہم آواز الفاظ جو شعر میں بدل کر آئیں', category: 'شاعری', emoji: '🎶'),
+      FlashCardItem(id: 'fc_8_2', gradeNumber: 8, front: 'ردیف', back: 'بالکل ایک جیسے الفاظ جو شعر کے آخر میں دہرائے جائیں', category: 'شاعری', emoji: '🔁'),
+      FlashCardItem(id: 'fc_8_3', gradeNumber: 8, front: 'استعارہ', back: 'براہِ راست کسی چیز کو دوسری چیز کہہ دینا', category: 'بلاغت', emoji: '🦁'),
+      FlashCardItem(id: 'fc_8_4', gradeNumber: 8, front: 'جیسی کرنی ویسی بھرنی', back: 'انسان کو اپنے عمل کے مطابق پھل ملتا ہے', category: 'ضرب المثل', emoji: '⚖️'),
+    ],
+  ),
+];
